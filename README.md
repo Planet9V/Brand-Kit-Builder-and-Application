@@ -1,11 +1,21 @@
-<div align="center">
+# Full-Stack Web Application
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This is a sample full-stack web application with a frontend, a backend, and documentation.
 
-  <h1>Built with AI Studio</h2>
+## Architecture
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+For a detailed explanation of the project's architecture, please see the [architecture documentation](docs/architecture.md).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Getting Started
 
-</div>
+To run this application, you need to have Docker and Docker Compose installed.
+
+1.  Clone this repository.
+2.  Open a terminal in the root directory of the project.
+3.  Run the following command:
+
+    ```bash
+    docker-compose up
+    ```
+
+4.  The frontend will be available at `http://localhost`, and the backend will be available at `http://localhost:8080`.
